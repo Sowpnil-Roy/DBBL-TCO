@@ -62,7 +62,7 @@ python3 -m http.server 8000     # then visit http://localhost:8000
 
 **Drag and drop — 30 seconds**
 
-1. Open <https://app.netlify.com/drop>
+1. Open <https://dbbl-tco-sowpnil.netlify.app/>
 2. Drag this folder onto the page
 3. You get a live URL immediately
 
